@@ -34,16 +34,20 @@ Siguiendo la **escuela clásica**, decide qué dependencias simulas y cuáles us
 ## Qué se pide
 
 1. **Diseña** las pruebas por escrito con la plantilla: casos normales, valores límite y casos de error.
-2. **Programa** la clase y sus tests con JUnit 5, siguiendo el formato AAA.
+2. **Programa los tests** con JUnit 5, siguiendo el formato AAA. El código de las clases ya está dado: no lo modifiques.
 3. Pon `@DisplayName` en cada test y una **descripción** en cada assert.
 4. **Ejecuta con cobertura** y revisa qué líneas y ramas quedan sin probar.
+
+## Código dado
+
+Las clases que hay que probar están en `src/main/java`.
 
 ## Solución
 
 - `diseno.md`: diseño escrito de las pruebas.
-- `src/`: código y tests.
+- `src/test/java`: tests.
 
-Intenta resolverlo antes de mirarla. Para ejecutar las pruebas (JDK 17 o superior):
+Intenta escribir tus pruebas antes de mirarla. Para ejecutar las pruebas (JDK 17 o superior):
 
 ```bash
 mvn test
